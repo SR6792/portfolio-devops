@@ -1,0 +1,35 @@
+SOORAJ RENJITH
++91 9061261185⋄Pathanamthitta,Kerela
+soorajrenjith1@gmail.com⋄linkedin.com/in/sooraj-renjith⋄github.com/SR6792
+EDUCATION
+Bachelor of Technology in Computer Science, Amal Jyothi College of Engineering 2023-2027
+Senior Secondary, Plaicd Vidya Vihar 2022-2023
+SKILLS
+FrontendHTML5, CSS3,JavaScript
+BackendNode.js, Express.js, REST APIs, Basic Auth (JWT)
+DatabaseSQLite, SQL (CRUD Operations)
+ToolsGit, GitHub, Postman
+Soft SkillsTeam Management,Communication,Leadership
+PROJECTS
+Student Skills Display Platform.
+•Built a full-stack submission system for managing student posts and admin approvals.
+•Developed backend using Node.js, Express, and SQLite for secure storage and retrieval of data.
+•Created responsive front-end using HTML, CSS, and JavaScript.
+•Improved submission review workflow and reduced manual effort by over 60%.
+MedIQ.
+•Developed a web-based medical information platform using HTML, CSS, JavaScript, and Node.js.
+•Implemented features for users to search, filter, and view verified medical information.
+•Built REST API endpoints with Express and stored data securely in SQLite.
+•Focused on responsive design and intuitive user interface for seamless accessibility.
+Calorie Tracker.
+•Created a full-stack application to track daily calorie intake and nutrition information.
+•Built backend with Node.js, Express, and SQLite for secure user data management.
+•Developed interactive frontend using HTML, CSS, and JavaScript for logging and visualizing meals.
+•Implemented data validation and summary dashboards to help users monitor dietary goals.
+EXTRA-CURRICULAR ACTIVITIES
+•Participated in online coding communities and discussions on JavaScript, Node.js, and full-stack development.
+•Built personal web projects to enhance front-end and back-end development skills.
+•Attended workshops and webinars on web development and programming best practices.
+LEADERSHIP
+•Mentored junior students in HTML, CSS, JavaScript, and Node.js through peer study sessions.
+•Coordinated group projects and helped organize online coding challenges for learning communities.
